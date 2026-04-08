@@ -253,5 +253,11 @@ const SITE_DATA = {
     desc: 'A simple, slick memory game in Javascript with random images',
     img: 'images/jsmemory.png',
     url: 'http://mwdchang.github.io/js-memory'
+  },
+  translator: {
+    title: 'Language Translator App (DE/EN)',
+    desc: 'A (mostly) vibecoded, language translator (de/en) app for Android that works offline. All in JS/wasm(via Capacitor) for an interesting challenge.',
+    img: 'images/translator.png',
+    url: 'https://github.com/mwdchang/lang-converter'
   }
 }
