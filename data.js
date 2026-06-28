@@ -144,61 +144,61 @@ const SITE_DATA = {
     title: 'Uncharted Hackathon 2018',
     desc: 'Pollution release correlations',
     img: 'images/uhack2018.png',
-    url: 'http://github.com/mwdchang/uhack2018'
+    url: 'https://github.com/mwdchang/uhack2018'
   },
   attractors: {
     title: 'Attractors',
     desc: 'Strange attractors, chaos systems, and other procedurally generated things',
     img: 'images/attractors.png',
-    url: 'http://mwdchang.github.io/attractors'
+    url: 'https://mwdchang.github.io/attractors'
   },
   theOtherSide: {
     title: 'The Other Side',
     desc: 'Finding and visualizing antipodes',
     img: 'images/the-other-side.png',
-    url: 'http://mwdchang.github.io/the-other-side'
+    url: 'https://mwdchang.github.io/the-other-side'
   },
   polaroids: {
     title: 'Polaroids',
     desc: 'Polaroid shader effects',
     img: 'images/g_polaroid.png',
-    url: 'http://mwdchang.github.io/polaroids'
+    url: 'https://mwdchang.github.io/polaroids'
   },
   songTiles: {
     title: 'Song Tiles',
     desc: 'Tile mosaic from album covers. Divide an image into grids, and for each cell calculate the best matching tile from a pool of images.',
     img: 'images/song-tiles.png',
-    url: 'http://mwdchang.github.io/song-tiles'
+    url: 'https://mwdchang.github.io/song-tiles'
   },
   songvis: {
     title: 'Song Visualization',
     desc: 'Visualizations and analyses of team\'s spotify playlist: track attributes such as length, energey, popularity, plus analysis of lyrical similarity',
     img: 'images/songvis.png',
-    url: 'http://github.com/mwdchang/songvis'
+    url: 'https://github.com/mwdchang/songvis'
   },
   tsp: {
     title: 'TSP-Fourier',
     desc: 'Image synthesis with TSP and Fourier transforms. Convolve an image and reconstruct it as a graph, then reformulate it as Fourier transforms.',
     img: 'images/tsp-fourier.png',
-    url: 'http://github.com/mwdchang/tsp-fourier'
+    url: 'https://github.com/mwdchang/tsp-fourier'
   },
   'image-util': {
     title: 'Image Utilities',
     desc: 'A collection of image manipulation functions for working with ImageData object. Colour filters, convolution kernels and other interesting effects',
     img: 'images/image-util.png',
-    url: 'http://github.com/mwdchang/image-util'
+    url: 'https://github.com/mwdchang/image-util'
   },
   'watts': {
     title: 'Watts-Strogatz graph generation',
     desc: 'Straying into graph theory. Experimention with generating and visualizing graphs with "small-world" properties',
     img: 'images/watts.png',
-    url: 'http://github.com/mwdchang/watts-strogatz'
+    url: 'https://github.com/mwdchang/watts-strogatz'
   },
   'tr-bot': {
     title: 'Discord bot',
     desc: 'Analyzer bot for the online game the-reincarnation. The bot interact with users, and performs battle simulation, match analysis, and suggest optimal unit pairings. ',
     img: 'images/tr-bot.png',
-    url: 'http://github.com/mwdchang/discord-tr-bot'
+    url: 'https://github.com/mwdchang/discord-tr-bot'
   },
   'better-search': {
     title: 'Better search',
@@ -210,7 +210,7 @@ const SITE_DATA = {
     title: 'Workbench',
     desc: 'A research synthesis tool for organizing, annotating, and presenting research artifacts. Inspired by a real-world "workbench" metaphor with 2D-physics',
     img: 'images/workbench.png',
-    url: 'http://github.com/mwdchang/workbench'
+    url: 'https://github.com/mwdchang/workbench'
   },
   ocr: {
     title: 'Tesseract OCR',
@@ -228,13 +228,13 @@ const SITE_DATA = {
     title: 'Point cloud volume',
     desc: 'Point cloud enclosed within parametric volumes. Made with ThreeJS and Tweakpane. This came from a discussion about using a custom shader pipeline backed by textures vs vanilla memory buffers for points transforms. This is the memory buffer version, it works pretty well (pending on enclosed geometries) to about 1 million particles on a 2013 MacbookPro.',
     img: 'images/particles.png',
-    url: 'http://mwdchang.github.io/particles-test'
+    url: 'https://mwdchang.github.io/particles-test'
   },
   boids: {
     title: 'Boids simulation',
     desc: 'Agent based modelling with boids simulation. Written in Javascript and webGL',
     img: 'images/boids.png',
-    url: 'http://mwdchang.github.io/boids'
+    url: 'https://mwdchang.github.io/boids'
   },
   askExtension: {
     title: 'Ask chrome extension',
@@ -252,12 +252,18 @@ const SITE_DATA = {
     title: 'Memory game',
     desc: 'A simple, slick memory game in Javascript with random images',
     img: 'images/jsmemory.png',
-    url: 'http://mwdchang.github.io/js-memory'
+    url: 'https://mwdchang.github.io/js-memory'
   },
   translator: {
     title: 'Language Translator App (DE/EN)',
     desc: 'A (mostly) vibecoded, language translator (de/en) app for Android that works offline. All in JS/wasm(via Capacitor) for an interesting challenge.',
     img: 'images/translator.png',
     url: 'https://github.com/mwdchang/lang-converter'
+  },
+  minesweeper: {
+    title: 'Football Sweeper',
+    desc: 'A minesweeper game on the surface of a foot(soccer) ball',
+    img: 'images/football-sweeper.jpg',
+    url: 'https://mwdchang.github.io/football-sweeper'
   }
 }
