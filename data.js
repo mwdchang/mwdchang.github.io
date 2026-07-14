@@ -265,5 +265,11 @@ const SITE_DATA = {
     desc: 'A minesweeper game on the surface of a foot(soccer) ball',
     img: 'images/football-sweeper.jpg',
     url: 'https://mwdchang.github.io/football-sweeper'
+  },
+  raytracer: {
+    title: 'Lightly-Rusted',
+    desc: 'A raytracer written in the Rust programming language',
+    img: 'images/raytracer.png',
+    url: 'https://github.com/mwdchang/lightly-rusted'
   }
 }
