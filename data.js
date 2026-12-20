@@ -28,7 +28,7 @@ const SITE_DATA = {
   },
   thesis: {
     title: 'My thesis project',
-    desc: 'VehicleVis: combinging text visualiation with 3D graphics to investigate complaint reports',
+    desc: 'VehicleVis: combining text visualization with 3D graphics to investigate complaint reports',
     img: 'images/g_thesis.png',
     url: GITHUB_ROOT + 'VehicleVis'
   },
@@ -64,7 +64,7 @@ const SITE_DATA = {
   },
   som: {
     title: 'SOM',
-    desc: 'Experiment with Self-organizing map. Here we encode MLB batters\'s status to detect similar players.',
+    desc: 'Experiment with self-organizing maps. Here we encode MLB batters\' status to detect similar players.',
     img: 'images/som.png',
     url: 'https://mwdchang.github.io/somVis/'
   },
@@ -100,7 +100,7 @@ const SITE_DATA = {
   },
   'trip-flow': {
     title: 'Trip Flow',
-    desc: 'Trip planning organizer/visualizer (Vue2, Firebase, Goole Maps) - Unfinished',
+    desc: 'Trip planning organizer/visualizer (Vue2, Firebase, Google Maps) - Unfinished',
     img: 'images/trip-flow.png',
     url: 'https://github.com/mwdchang/trip-flow'
   },
@@ -172,7 +172,7 @@ const SITE_DATA = {
   },
   songvis: {
     title: 'Song Visualization',
-    desc: 'Visualizations and analyses of team\'s spotify playlist: track attributes such as length, energey, popularity, plus analysis of lyrical similarity',
+    desc: 'Visualizations and analyses of team\'s Spotify playlist: track attributes such as length, energy, popularity, plus analysis of lyrical similarity',
     img: 'images/songvis.png',
     url: 'https://github.com/mwdchang/songvis'
   },
@@ -190,7 +190,7 @@ const SITE_DATA = {
   },
   'watts': {
     title: 'Watts-Strogatz graph generation',
-    desc: 'Straying into graph theory. Experimention with generating and visualizing graphs with "small-world" properties',
+    desc: 'Straying into graph theory. Experimenting with generating and visualizing graphs with "small-world" properties',
     img: 'images/watts.png',
     url: 'https://github.com/mwdchang/watts-strogatz'
   },
@@ -202,7 +202,7 @@ const SITE_DATA = {
   },
   'better-search': {
     title: 'Better search',
-    desc: 'Experiments with better ways to search through a collection of text, with intentions to extract out co-occuring narratives with NLP/ML techniques.',
+    desc: 'Experiments with better ways to search through a collection of text, with intentions to extract out co-occurring narratives with NLP/ML techniques.',
     img: '',
     url: 'https://github.com/mwdchang/better-search'
   },
@@ -220,7 +220,7 @@ const SITE_DATA = {
   },
   uhack2023: {
     title: 'Hackathon 2023',
-    desc: 'We made Azul, a Slackbot capable of summarizing and synthesizing conversations, as well as providing additional context. Imaging the case where you are back from a short vacation, or you are not familar with the topics of dicussion, Azul can help!! Azul is built on top of GPT3.5 LLM',
+    desc: 'Slackbot to summarizing, synthesizing conversations, and additional context. Great when you come back from vacation or not familiar with the subject matteGreat when you come back from vacation or not familiar with the subject matter.',
     img: 'images/uhack2023.png',
     url: 'https://github.com/mwdchang/uncharted-hack2023'
   },
@@ -238,13 +238,13 @@ const SITE_DATA = {
   },
   askExtension: {
     title: 'Ask chrome extension',
-    desc: 'AI/LLM-assisted extension for organzing questions/answers and formulate future study plans',
+    desc: 'AI/LLM-assisted extension for organizing questions/answers and formulating future study plans',
     img: '',
     url: 'https://github.com/mwdchang/ask-extension'
   },
   transformerClassifier: {
     title: 'Transformer classifier',
-    desc: 'A customizable, transformer-based classifier that leveages folders and their contents for easy and hassle-free setup',
+    desc: 'A customizable, transformer-based classifier that leverages folders and their contents for easy and hassle-free setup',
     img: 'images/transformerClassifier.png',
     url: 'https://github.com/mwdchang/transformer-classifier'
   },

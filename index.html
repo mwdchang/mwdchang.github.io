@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html>
-<head lang="en">
+<html lang="en">
+<head>
   <title>Daniel Chang - Visualization and Data Science</title>
-  <meta charset="utf-8"></meta>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
   <meta name="author" content="Daniel Chang"/>
 
@@ -10,13 +10,12 @@
   <meta name="description" content="Visualization, graphics, artificial intelligence and other tinkering/experiments."/>
   <meta name="google-site-verification" content="0MmLAOjD9r6EnYxqcC8Xan96ZG5zaA6YNXs4I-3hLgM" />
 
-  <!-- External css goes in here -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta/css/bootstrap.min.css" integrity="sha384-/Y6pD6FV/Vv2HJnA6t+vslU6fwYXjCFtcEpHbNJ0lyAFsXTsjBbfaDjzALeQsN6M" crossorigin="anonymous">
-  <link rel="stylesheet" type="text/css" href="style.css"></link>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="style.css">
 
-  <!-- External javascripts goes in here -->
   <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
   <script src="https://d3js.org/d3.v7.min.js"></script>
 
@@ -25,209 +24,197 @@
 </head>
 <body>
   <section id="vue-app">
-  <div class="container">
-     <div class="container-header" style="margin-bottom: 5px">About</div>
-     <div class="intro">
-       <div>
-         <img src="images/me2.jpg" style="border-radius: 15%; height: 125px"></img>
-         <div style="font-size:150%">
-           <a class="a-icon" href="http://ca.linkedin.com/in/mengweichang"> <i class="fa fa-linkedin-square"></i> </a>
-           <a class="a-icon" href="https://github.com/mwdchang"> <i class="fa fa-github-square"></i> </a>
-           <a class="a-icon" href="https://www.facebook.com/mengwei.d.chang"> <i class="fa fa-facebook-square"></i> </a>
-           <!--
-           <a class="a-icon" href="https://plus.google.com/photos/114361941566420058566/albums?banner=pwa"> <i class="fa fa-google-plus-square"></i> </a>
-           -->
-         </div>
-       </div>
-       <div style="margin-left: 1rem; width: 60%; font-size:90%">
-         <p>
-         Hi there! I am Daniel. I work as a principal research engineer, working on problems related to augmented-intelligence and building better tools for scientists/researchers. 
-         </p>
+    <header class="site-header">
+      <div class="container">
+        <a class="site-brand" href="/">Daniel Chang</a>
+        <nav class="section-nav" aria-label="Page sections">
+          <a href="#recent">Recent</a>
+          <a href="#ml">ML &amp; AI</a>
+          <a href="#vis">Vis &amp; Graphics</a>
+          <a href="#misc">Misc</a>
+        </nav>
+      </div>
+    </header>
 
-         <p>
-         I am primarily interested in Visualization, Machine Learning, and HCI-related topics.
-         This page lists some of my side projects. I am always up for collaboration on interesting ideas and learning new things. 
-         Drop me a line at <strong>mwdchang@gmail.com</strong>.
-         </p>
-
-         <div>
-           <a href="/#ml">ML and AI</a> |
-           <a href="/#vis">Vis and Graphics</a> |
-           <a href="/#misc">Misc</a>
-         </div>
-       </div>
-       <div id="clock3" style="display:block; width: 160px; height: 160px"></div>
-     </div>
-  </div>
-
-  <div class="container">
-    <div class="container-header">Recent projects and works in progress</div>
-    <div class="slick-container">
-      <slick-cell k="looper"></slick-cell>
-      <slick-cell k="raytracer"></slick-cell>
+    <div class="container"> 
+      <div style="height: 0.5rem">&nbsp;</div>
+      <div class="intro">
+        <div class="intro-side">
+          <img class="intro-avatar" src="images/me2.jpg" alt="Portrait of Daniel Chang">
+          <div class="intro-links">
+            <a class="a-icon" href="https://ca.linkedin.com/in/mengweichang" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+            <a class="a-icon" href="https://github.com/mwdchang" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-square-github"></i></a>
+            <a class="a-icon" href="https://www.facebook.com/mengwei.d.chang" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-square-facebook"></i></a>
+          </div>
+        </div>
+        <div class="intro-copy">
+          <h1 class="intro-title">Daniel Chang</h1>
+          <p class="intro-tagline">Visualization &middot; Machine Learning &middot; HCI</p>
+          <p>
+            Hi there! I am a principal research engineer, working on problems related to augmented-intelligence and building better tools for scientists and researchers.
+          </p>
+          <p>
+            This page showcases some of my side projects. I am always open to collaborating interesting ideas and learning new things.
+            Feel free to drop me a line at <a href="mailto:mwdchang@gmail.com">mwdchang@gmail.com</a>.
+          </p>
+        </div>
+        <div id="clock3" class="intro-clock" aria-hidden="true"></div>
+      </div>
     </div>
-  </div>
-  <br>
 
-  <div class="container" id="ml">
-    <div class="container-header">Machine-Learning and AI</div>
-    <div class="slick-container">
-      <slick-cell k="translator"></slick-cell>
-      <slick-cell k="transformerClassifier"></slick-cell>
-      <slick-cell k="askExtension"></slick-cell>
-      <slick-cell k="uhack2023"></slick-cell>
-      <slick-cell k="ocr"></slick-cell>
-      <slick-cell k="better-search"></slick-cell>
-      <slick-cell k="tfjs-gan"></slick-cell>
-      <slick-cell k="lda"></slick-cell>
-      <slick-cell k="tfjs-wine"></slick-cell>
-      <slick-cell k="qlearning"></slick-cell>
-      <slick-cell k="text-gen"></slick-cell>
-      <slick-cell k="louvain"></slick-cell>
-      <slick-cell k="tensor-mlb"></slick-cell>
-      <slick-cell k="dbscan"></slick-cell>
-      <slick-cell k="kmeans"></slick-cell>
-      <slick-cell k="som"></slick-cell>
+    <div class="container" id="recent">
+      <div class="container-header">Recent</div>
+      <div class="slick-container">
+        <slick-cell k="looper"></slick-cell>
+        <slick-cell k="raytracer"></slick-cell>
+      </div>
     </div>
-  </div>
-  <br>
 
-  <div class="container" id="vis">
-    <div class="container-header">Data Visualization and Graphics</div>
-    <p>
-    Computer graphics and data-viz related things. I have a particular interst with procedurally generated images and image synthesis.
-    </p>
-    <div class="slick-container">
-      <slick-cell k="boids"></slick-cell>
-      <slick-cell k="particles"></slick-cell>
-      <slick-cell k="tsp"></slick-cell>
-      <slick-cell k="songvis"></slick-cell>
-      <slick-cell k="songTiles"></slick-cell>
-      <slick-cell k="polaroids"></slick-cell>
-      <slick-cell k="theOtherSide"></slick-cell>
-      <slick-cell k="attractors"></slick-cell>
-      <slick-cell k="uhack2018"></slick-cell>
-      <slick-cell k="arc"></slick-cell>
-      <slick-cell k="fisheye"></slick-cell>
-      <slick-cell k="perlin"></slick-cell>
-      <slick-cell k="shader"></slick-cell>
+    <div class="container" id="ml">
+      <div class="container-header">Machine Learning &amp; AI</div>
+      <div class="slick-container">
+        <slick-cell k="translator"></slick-cell>
+        <slick-cell k="transformerClassifier"></slick-cell>
+        <slick-cell k="askExtension"></slick-cell>
+        <slick-cell k="uhack2023"></slick-cell>
+        <slick-cell k="ocr"></slick-cell>
+        <slick-cell k="better-search"></slick-cell>
+        <slick-cell k="tfjs-gan"></slick-cell>
+        <slick-cell k="lda"></slick-cell>
+        <slick-cell k="tfjs-wine"></slick-cell>
+        <slick-cell k="qlearning"></slick-cell>
+        <slick-cell k="text-gen"></slick-cell>
+        <slick-cell k="louvain"></slick-cell>
+        <slick-cell k="tensor-mlb"></slick-cell>
+        <slick-cell k="dbscan"></slick-cell>
+        <slick-cell k="kmeans"></slick-cell>
+        <slick-cell k="som"></slick-cell>
+      </div>
     </div>
-  </div>
-  <br>
 
-  <div class="container" id="misc">
-    <div class="container-header">Tinkerings</div>
-    <p>
-    Miscellaneous experiments. 
-    </p>
-    <div class="slick-container">
-      <slick-cell k="minesweeper"></slick-cell>
-      <slick-cell k="jsmemory"></slick-cell>
-      <slick-cell k="workbench"></slick-cell>
-      <slick-cell k="tr-bot"></slick-cell>
-      <slick-cell k="image-util"></slick-cell>
-      <slick-cell k="watts"></slick-cell>
-      <slick-cell k="bh2018"></slick-cell>
-      <slick-cell k="luby"></slick-cell>
-      <slick-cell k="stckr"></slick-cell>
-      <slick-cell k="thesis"></slick-cell>
-      <slick-cell k="clock"></slick-cell>
-      <!--
-      <slick-cell k="grid"></slick-cell>
-      -->
+    <div class="container" id="vis">
+      <div class="container-header">Visualization and Graphics</div>
+      <p>
+        Computer graphics and data-viz related things. I have a particular interest in procedurally generated images and image synthesis.
+      </p>
+      <div class="slick-container">
+        <slick-cell k="boids"></slick-cell>
+        <slick-cell k="particles"></slick-cell>
+        <slick-cell k="tsp"></slick-cell>
+        <slick-cell k="songvis"></slick-cell>
+        <slick-cell k="songTiles"></slick-cell>
+        <slick-cell k="polaroids"></slick-cell>
+        <slick-cell k="theOtherSide"></slick-cell>
+        <slick-cell k="attractors"></slick-cell>
+        <slick-cell k="uhack2018"></slick-cell>
+        <slick-cell k="arc"></slick-cell>
+        <slick-cell k="fisheye"></slick-cell>
+        <slick-cell k="perlin"></slick-cell>
+        <slick-cell k="shader"></slick-cell>
+      </div>
     </div>
-  </div>
-  <br>
 
-
-  <div class="container">
-    <div class="container-header">Unfinished</div>
-    <p>
-    These projects are, for one reason or another, incomplete or abandoned. Nevertheless, there are still some interesting/good ideas, and code that can be reused/recycled for other shenanigans.
-    </p>
-
-    <div class="slick-container">
-      <slick-cell k="trip-flow"></slick-cell>
-      <slick-cell k="nebulis"></slick-cell>
+    <div class="container" id="misc">
+      <div class="container-header">Tinkerings</div>
+      <p>
+        Miscellaneous and weekend experiments.
+      </p>
+      <div class="slick-container">
+        <slick-cell k="minesweeper"></slick-cell>
+        <slick-cell k="jsmemory"></slick-cell>
+        <slick-cell k="workbench"></slick-cell>
+        <slick-cell k="tr-bot"></slick-cell>
+        <slick-cell k="image-util"></slick-cell>
+        <slick-cell k="watts"></slick-cell>
+        <slick-cell k="bh2018"></slick-cell>
+        <slick-cell k="luby"></slick-cell>
+        <slick-cell k="stckr"></slick-cell>
+        <slick-cell k="thesis"></slick-cell>
+        <slick-cell k="clock"></slick-cell>
+        <!-- <slick-cell k="grid"></slick-cell> -->
+      </div>
     </div>
-  </div>
-  <br>
 
-  <div class="container">
-    <div class="container-header">Publications</div>
-    <p>
-    Research publication I was involved in.
-    </p>
-    <ul>
-      <li>
-        ACM-CHI 2024 (Workshop): Towards Accessible, Flexible and Collaborative Scientific Modeling with Terarium<br>
-        <i><small>Proulx, P., J. Waese, MW. Chang, et al, </small></i>
-      </li>
-      <li>
-        IEEE-VIS 2021: A Mixed-Initiative Visual Analytics Approach for Qualitative Causal Modeling<br>
-        <i><small>Fahd Husain; Pascale Proulx; <strong>Meng-Wei Chang</strong>; Rosa Romero-Gómez; Holland Vasquez</small></i>
-      </li>
-      <li>
-        MobileCHI 2014: Interaction for Reading Comprehension on Mobile Devices<br>
-        <i><small>Rafael Veras, E Paluka, <strong>MW Chang</strong>, V Tsang, F Shein, C Collins</small></i>
-      </li>
-      <li>
-        Pacific-Vis 2013: Exploring entities in text with descriptive non-photorealistic rendering <br>
-        <i><small><strong>Meng-Wei Chang</strong>, Christopher Collins</small></i>
-      </li>
-    </ul>
-  </div>
+    <div class="container">
+      <div class="container-header">Unfinished</div>
+      <p>
+        These projects are, for one reason or another, incomplete or abandoned. Nevertheless, there are still some interesting/good ideas, and code that can be reused/recycled for other shenanigans.
+      </p>
+      <div class="slick-container">
+        <slick-cell k="trip-flow"></slick-cell>
+        <slick-cell k="nebulis"></slick-cell>
+      </div>
+    </div>
 
+    <div class="container">
+      <div class="container-header">Publications</div>
+      <p>
+        Research publications I was involved in.
+      </p>
+      <ul class="pub-list">
+        <li>
+          ACM-CHI 2024 (Workshop): Towards Accessible, Flexible and Collaborative Scientific Modeling with Terarium<br>
+          <i><small>Proulx, P., J. Waese, MW. Chang, et al, </small></i>
+        </li>
+        <li>
+          IEEE-VIS 2021: A Mixed-Initiative Visual Analytics Approach for Qualitative Causal Modeling<br>
+          <i><small>Fahd Husain; Pascale Proulx; <strong>Meng-Wei Chang</strong>; Rosa Romero-Gómez; Holland Vasquez</small></i>
+        </li>
+        <li>
+          MobileCHI 2014: Interaction for Reading Comprehension on Mobile Devices<br>
+          <i><small>Rafael Veras, E Paluka, <strong>MW Chang</strong>, V Tsang, F Shein, C Collins</small></i>
+        </li>
+        <li>
+          Pacific-Vis 2013: Exploring entities in text with descriptive non-photorealistic rendering<br>
+          <i><small><strong>Meng-Wei Chang</strong>, Christopher Collins</small></i>
+        </li>
+      </ul>
+    </div>
 
-
-  <div class="container">
-    <small><em>
-      This page is made haphazardly with Vue3, Boostrap, and D3.
-      Stirred together until the number of JS errors approached 0 ... ¯\_(ツ)_/¯ </em>
-    </small>
-  </div>
+    <div class="container site-footer">
+      <em>
+        Created haphazardly with Vue 3, D3, and a little too much CSS.
+        Stirred together until the number of errors approached zero ... ¯\_(ツ)_/¯
+      </em>
+    </div>
   </section>
 </body>
 
 <script>
-const { createApp, ref } = Vue;
-
-// const component1 = {
-//   template: `<div> {{ item }} <p>{{ prop }}</p></div>`,
-//   props: ['prop'],
-//   data: () => ({ 
-//     item: 'test' 
-//   }),
-// };
+const { createApp } = Vue;
 
 const slickCell = {
   props: ['k'],
   data: function() {
-    return SITE_DATA[this.k] || {
-      title: '???',
-      desc: 'Coming soon...',
-      img: '',
-      url: ''
-    }
+    return {
+      ...(SITE_DATA[this.k] || {
+        title: '???',
+        desc: 'Coming soon...',
+        img: '',
+        url: ''
+      })
+    };
   },
-  template: '<a class="cell" :href.bind="url" target="_blank">' +
-    '<img :src="img" style="width:100%" />' +
-    '<div class="cell-desc"><div class="cell-title"> {{ title }} </div><small>{{ desc }}</small></div>' +
+  template: '<a class="cell" :href="url" target="_blank" rel="noopener noreferrer">' +
+    '<img v-if="img" :src="img" :alt="title" loading="lazy">' +
+    '<span v-else class="cell-placeholder" aria-hidden="true">{{ title.charAt(0) }}</span>' +
+    '<div class="cell-desc"><div class="cell-title">{{ title }}</div><small>{{ desc }}</small></div>' +
     '</a>'
 };
 
-const app = createApp({
-  setup() {},
-});
-
-// app.component('test', component1);
+const app = createApp({ setup() {} });
 app.component('slick-cell', slickCell);
 app.mount('#vue-app');
 
 let c3 = new ArcClock({
-   showCenter: true
+  showCenter: true,
+  centerColour: '#ffeeff',
+  centerTextColour: '#112211',
+  hourColour: '#3b5bdb',
+  minuteColour: '#6f8bf0',
+  secondColour: '#a9bcf7',
+  waveColour: '#a9bcf7'
 });
 c3.render('#clock3');
-
 </script>
 </html>
