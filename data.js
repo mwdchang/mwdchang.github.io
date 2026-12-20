@@ -271,5 +271,11 @@ const SITE_DATA = {
     desc: 'A raytracer written in the Rust programming language',
     img: 'images/raytracer.png',
     url: 'https://github.com/mwdchang/lightly-rusted'
+  },
+  looper: {
+    title: "Looper",
+    desc: "Vibe backing track and looper for practicing guitar",
+    img: 'images/looper.png',
+    url: 'https://github.com/mwdchang/looper'
   }
 }
