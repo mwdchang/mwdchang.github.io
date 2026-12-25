@@ -1,5 +1,4 @@
 const GITHUB_ROOT = 'https://github.com/mwdchang/';
-const PAGE_ROOT = 'https://mwdchang.github.io/';
 
 const SITE_DATA = {
   nebulis: {
@@ -91,12 +90,6 @@ const SITE_DATA = {
     desc: 'Tensorflow classification for MLB batters based on career statistics. Divide batters into 4 different hall-of-fame categories and see if we can build a classifier based on simple stats.',
     img: 'images/tensor-mlb.png',
     url: 'https://github.com/mwdchang/tensor-mlb-batting'
-  },
-  'text-gen': {
-    title: 'Text generation',
-    desc: 'Text generation with LSTM and Maximum-Likelihood models',
-    img: 'images/text-gen.png',
-    url: GITHUB_ROOT + 'text-gen'
   },
   'trip-flow': {
     title: 'Trip Flow',
